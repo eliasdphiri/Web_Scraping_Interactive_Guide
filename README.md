@@ -23,7 +23,7 @@ Everything lives in one file, `index.html`. There is nothing to install or build
 
 ## Running the App
 
-Open `index.html` in a web browser (for example Chrome or Firefox).
+Try it live at https://eliasdphiri.github.io/Web_Scraping_Interactive_Guide/, or open `index.html` in a web browser (for example Chrome or Firefox).
 
 ## Further Development
 
