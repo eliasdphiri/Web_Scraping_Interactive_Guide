@@ -9,8 +9,9 @@
         .container { max-width: 800px; margin: auto; }
         .section { margin-bottom: 20px; padding: 10px; border: 1px solid #ddd; border-radius: 5px; }
         .hidden { display: none; }
-        button { background-color: #4CAF50; color: white; padding: 10px 15px; border: none; cursor: pointer; }
-        button:hover { background-color: #45a049; }
+        button { background-color: #2e7d32; color: white; padding: 10px 15px; border: none; border-radius: 4px; cursor: pointer; font-size: 1rem; }
+        button:hover, button:focus-visible { background-color: #1b5e20; }
+        button:focus-visible { outline: 3px solid #ffb300; outline-offset: 2px; }
     </style>
 </head>
 <body>
@@ -24,7 +25,7 @@
 
         <div class="section">
             <h2>Uses of Web Scraping</h2>
-            <button onclick="toggleContent('uses')">Show/Hide Uses</button>
+            <button type="button" aria-expanded="false" aria-controls="uses" data-label="Uses" onclick="toggleContent(this)">Show Uses</button>
             <ul id="uses" class="hidden">
                 <li>Brand Monitoring and Competition Analysis</li>
                 <li>Machine Learning</li>
@@ -36,7 +37,7 @@
 
         <div class="section">
             <h2>Techniques of Web Scraping</h2>
-            <button onclick="toggleContent('techniques')">Show/Hide Techniques</button>
+            <button type="button" aria-expanded="false" aria-controls="techniques" data-label="Techniques" onclick="toggleContent(this)">Show Techniques</button>
             <ul id="techniques" class="hidden">
                 <li>Manual Extraction Techniques</li>
                 <li>Automated Extraction Techniques</li>
@@ -48,7 +49,7 @@
 
         <div class="section">
             <h2>Challenges of Web Scraping</h2>
-            <button onclick="toggleContent('challenges')">Show/Hide Challenges</button>
+            <button type="button" aria-expanded="false" aria-controls="challenges" data-label="Challenges" onclick="toggleContent(this)">Show Challenges</button>
             <ul id="challenges" class="hidden">
                 <li>Data Warehousing</li>
                 <li>Website Structure Changes</li>
@@ -59,7 +60,7 @@
 
         <div class="section">
             <h2>Legality of Web Scraping</h2>
-            <p>The legality of web scraping is a sensitive topic. It can be beneficial for tasks like search engine indexing and price comparison services, but it can also be misused for malicious purposes.</p>
+            <p>The legality of web scraping is a sensitive topic. It can be beneficial for tasks like search engine indexing and price comparison services, but it can also be misused for malicious purposes. Before scraping a site, read its terms of use and its <code>robots.txt</code> file, and do not collect personal data without a lawful reason.</p>
         </div>
 
         <div class="section">
@@ -69,13 +70,13 @@
     </div>
 
     <script>
-        function toggleContent(id) {
-            var content = document.getElementById(id);
-            if (content.style.display === "none" || content.style.display === "") {
-                content.style.display = "block";
-            } else {
-                content.style.display = "none";
-            }
+        // Show or hide the list a button controls, and keep the button's
+        // label and aria-expanded state in step with what is on screen.
+        function toggleContent(button) {
+            var content = document.getElementById(button.getAttribute("aria-controls"));
+            var isHidden = content.classList.toggle("hidden");
+            button.setAttribute("aria-expanded", String(!isHidden));
+            button.textContent = (isHidden ? "Show " : "Hide ") + button.dataset.label;
         }
     </script>
 </body>

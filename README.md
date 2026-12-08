@@ -1,25 +1,32 @@
-# Web_Scraping_Interactive_Guide
-This is the README file for the Web Scraping Interactive Guide, a simple web application that provides an introduction to web scraping concepts.
+# Web Scraping Interactive Guide
 
-Features:
+A single-page introduction to web scraping concepts, with sections that expand and collapse.
 
-Explains the basics of web scraping
-Showcases uses of web scraping with expandable sections
-Covers techniques, challenges, and legality aspects
-Technologies Used:
+## What It Covers
 
-HTML: Provides the structure of the web page
-CSS: Styles the visual appearance of the elements
-JavaScript: Adds interactivity by showing/hiding content sections
-Running the App:
+| Section | Content |
+| --- | --- |
+| What is Web Scraping? | A short definition |
+| Uses | Common applications, in an expandable list |
+| Techniques | Manual and automated approaches, in an expandable list |
+| Challenges | What makes scraping hard, in an expandable list |
+| Legality | Why to check a site's terms and `robots.txt` first |
+| Future | Where data scraping is heading |
 
-Save the HTML, CSS, and JavaScript files in the same directory.
-Open the HTML file in a web browser (e.g., Chrome, Firefox).
-Further Development:
+## Technologies Used
 
-Expand on each section with detailed explanations and examples.
-Include interactive quizzes or exercises to test user understanding.
-Implement functionality to explore different web scraping techniques with code examples.
-Note:
+- **HTML:** the structure of the page
+- **CSS:** the visual styling
+- **JavaScript:** shows and hides the expandable sections
 
-This is a basic example to demonstrate the concept of an interactive web app on web scraping. You can extend it further with more content and functionalities.
+Everything lives in one file, `index.html`. There is nothing to install or build.
+
+## Running the App
+
+Open `index.html` in a web browser (for example Chrome or Firefox).
+
+## Further Development
+
+- Expand each section with detailed explanations and examples.
+- Include interactive quizzes or exercises to test understanding.
+- Add code examples for the different web scraping techniques.
