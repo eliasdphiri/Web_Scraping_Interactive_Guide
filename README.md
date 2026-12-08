@@ -30,3 +30,7 @@ Open `index.html` in a web browser (for example Chrome or Firefox).
 - Expand each section with detailed explanations and examples.
 - Include interactive quizzes or exercises to test understanding.
 - Add code examples for the different web scraping techniques.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
